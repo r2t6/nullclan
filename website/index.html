@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NULL — Rust Clan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="noise"></div>
+    <div class="scanlines"></div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <nav>
+            <div class="logo">NULL</div>
+            <a href="https://discord.gg/ATaFVyEgYs" target="_blank" class="discord-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/>
+                </svg>
+                Join Discord
+            </a>
+        </nav>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="NULL">NULL</h1>
+            <p class="tagline">DOMINATE. RAID. CONQUER.</p>
+            <p class="subtitle">A new force on Officials & 2x servers.</p>
+            <a href="#apply" class="cta-btn">APPLY NOW</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>WHO WE ARE</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-number">01</div>
+                    <h3>NEW CLAN</h3>
+                    <p>We're building something from the ground up. Get in early and become a core member.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-number">02</div>
+                    <h3>OFFICIALS & 2x</h3>
+                    <p>We play official servers and 2x modded. Serious gameplay, serious commitment.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-number">03</div>
+                    <h3>NO TOLERANCE</h3>
+                    <p>Honesty is non-negotiable. Lying about hours or any info = immediate ban.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Section -->
+    <section class="apply" id="apply">
+        <div class="container">
+            <h2>APPLICATION</h2>
+            <p class="form-intro">Think you have what it takes? Fill out the form below. Be honest — we will verify.</p>
+            <form class="application-form" id="applicationForm">
+                <div class="form-group">
+                    <label for="role">What role do you consider yourself being?</label>
+                    <select id="role" name="role" required>
+                        <option value="" disabled selected>Select your role...</option>
+                        <option value="Farmer">Farmer</option>
+                        <option value="PvPer">PvPer</option>
+                        <option value="Roamer">Roamer</option>
+                        <option value="Electrician">Electrician</option>
+                        <option value="Builder">Builder</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">How old are you?</label>
+                    <input type="number" id="age" name="age" placeholder="Enter your age" min="13" max="99" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="findUs">How did you find this clan?</label>
+                    <textarea id="findUs" name="findUs" placeholder="Tell us how you discovered NULL..." rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="whyJoin">Why do you want to join this clan?</label>
+                    <textarea id="whyJoin" name="whyJoin" placeholder="What makes you want to be part of NULL?" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="hours">How many hours do you have?</label>
+                    <span class="warning">⚠ Lying will result in an immediate ban</span>
+                    <input type="number" id="hours" name="hours" placeholder="Enter your total hours in Rust" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="discord">What's your Discord username?</label>
+                    <input type="text" id="discord" name="discord" placeholder="e.g. username#0000 or username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="steamId">What's your Steam ID?</label>
+                    <input type="text" id="steamId" name="steamId" placeholder="e.g. 76561198xxxxxxxxx" required>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>SUBMIT APPLICATION</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Success Message -->
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">✓</div>
+                <h3>APPLICATION SUBMITTED</h3>
+                <p>Join our Discord server to stay updated on your application status.</p>
+                <a href="https://discord.gg/ATaFVyEgYs" target="_blank" class="discord-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/>
+                    </svg>
+                    Join Discord Server
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <span class="footer-logo">NULL</span>
+                <span class="footer-text">© 2025 NULL Clan. All rights reserved.</span>
+                <a href="https://discord.gg/ATaFVyEgYs" target="_blank" class="footer-discord">Discord</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
